@@ -1,0 +1,31 @@
+{
+  "origin_archive": "RAGDONGY_GD09_FIX1_RESULT(2).zip",
+  "version": "GD09_FIX1",
+  "configured": 50,
+  "recorded": 50,
+  "api_or_case_errors": 3,
+  "complete": false,
+  "real_model_inference": true,
+  "human_reviewed_in_original": 0,
+  "content_pass_rate_in_original": null,
+  "metric_overall": {
+    "api_or_case_errors": 3,
+    "configured": 50,
+    "error_rate_among_recorded": 0.06,
+    "faithfulness_or_citation_semantic_accuracy_automatic": null,
+    "full_set_pass_rate": null,
+    "hit_at_10": 0.7714285714285715,
+    "hit_at_5": 0.6285714285714286,
+    "human_review_coverage": 0.0,
+    "human_reviewed": 0,
+    "latency_median_seconds": 48.1803416555,
+    "latency_p95_seconds": 86.52511649685005,
+    "mean_score_on_reviewed": null,
+    "numeric_reference_id_validity": 1.0,
+    "pass_count_on_reviewed": 0,
+    "pass_rate_on_reviewed": null,
+    "recorded": 50,
+    "retrieval_scored_cases": 35
+  },
+  "interpretation": "These are execution/retrieval figures; not semantically validated answer accuracy."
+}

@@ -1,0 +1,21 @@
+{
+  "QWEN": {
+    "model": "qwen3:14b",
+    "digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+    "family": "qwen3",
+    "quantization": "Q4_K_M",
+    "thinking": true,
+    "license": "Apache-2.0",
+    "pin_origin": "Verified V24 MODEL_AUDIT.json and original pin"
+  },
+  "GEMMA": {
+    "model": "gemma3:12b-it-q4_K_M",
+    "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+    "family": "gemma3",
+    "quantization": "Q4_K_M",
+    "thinking": false,
+    "license": "Gemma Terms of Use",
+    "license_url": "https://ai.google.dev/gemma/terms",
+    "pin_origin": "Official Ollama registry immutable manifest bytes fetched 2026-10-28"
+  }
+}

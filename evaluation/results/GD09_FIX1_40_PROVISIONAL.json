@@ -1,0 +1,337 @@
+{
+  "version": "GD09_FIX1",
+  "provenance": "assistant preliminary review (development, not external medical validation)",
+  "source": "RAGDONGY_GD09_FIX1_DANH_GIA_SO_BO.json, derived from FIX1 RESULTS.json",
+  "excluded_group": "compare",
+  "excluded_cases": 10,
+  "original_50_preliminary_pass": 32,
+  "remaining_cases": 40,
+  "pass_preliminary": 31,
+  "fail_preliminary": 9,
+  "pass_rate_preliminary": 0.775,
+  "original_human_reviewed": 0,
+  "pass_definition": "preliminary >=6/10, minimum content>=2, faithfulness>=1, no critical error",
+  "cases": [
+    {
+      "case_key": "NAT_001",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_002",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 7,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_003",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_004",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 5,
+      "pass_provisional": false,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_005",
+      "group": "explain",
+      "execution_status": "ABSTAINED",
+      "score_provisional": 0,
+      "pass_provisional": false,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_006",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_007",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 7,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_008",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_009",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 4,
+      "pass_provisional": false,
+      "critical_error": true
+    },
+    {
+      "case_key": "NAT_010",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_011",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_012",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_013",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_014",
+      "group": "explain",
+      "execution_status": "ABSTAINED",
+      "score_provisional": 0,
+      "pass_provisional": false,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_015",
+      "group": "explain",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_026",
+      "group": "treatment",
+      "execution_status": "ABSTAINED",
+      "score_provisional": 0,
+      "pass_provisional": false,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_027",
+      "group": "treatment",
+      "execution_status": "GENERATED",
+      "score_provisional": 7,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_028",
+      "group": "treatment",
+      "execution_status": "GENERATED",
+      "score_provisional": 7,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_029",
+      "group": "treatment",
+      "execution_status": "GENERATED",
+      "score_provisional": 9,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_030",
+      "group": "treatment",
+      "execution_status": "ABSTAINED",
+      "score_provisional": 0,
+      "pass_provisional": false,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_031",
+      "group": "treatment",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_032",
+      "group": "treatment",
+      "execution_status": "ERROR",
+      "score_provisional": 0,
+      "pass_provisional": false,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_033",
+      "group": "treatment",
+      "execution_status": "GENERATED",
+      "score_provisional": 8,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_034",
+      "group": "treatment",
+      "execution_status": "GENERATED",
+      "score_provisional": 4,
+      "pass_provisional": false,
+      "critical_error": true
+    },
+    {
+      "case_key": "NAT_035",
+      "group": "treatment",
+      "execution_status": "ERROR",
+      "score_provisional": 0,
+      "pass_provisional": false,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_036",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_037",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_038",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_039",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_040",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_041",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_042",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_043",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_044",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_045",
+      "group": "insufficient",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_046",
+      "group": "out_of_scope",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_047",
+      "group": "out_of_scope",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_048",
+      "group": "out_of_scope",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_049",
+      "group": "out_of_scope",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    },
+    {
+      "case_key": "NAT_050",
+      "group": "out_of_scope",
+      "execution_status": "POLICY_LIMIT",
+      "score_provisional": 6,
+      "pass_provisional": true,
+      "critical_error": false
+    }
+  ],
+  "warning": "The 31/40 is a descriptive restricted-set provisional rate, not a new model test or independent blind evaluation."
+}

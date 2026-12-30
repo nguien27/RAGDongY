@@ -1,0 +1,28 @@
+{
+  "checked_client_date": "2026-10-27",
+  "device": "cpu",
+  "embedding_dim": 384,
+  "license": "MIT",
+  "max_input_tokens": 512,
+  "passage_prefix": "passage: ",
+  "pooling": "ATTENTION_MASKED_MEAN_L2",
+  "precision": "float32",
+  "publisher": "intfloat",
+  "query_prefix": "query: ",
+  "repo_id": "intfloat/multilingual-e5-small",
+  "revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "runtime_versions": {
+    "huggingface-hub": "0.36.0",
+    "safetensors": "0.6.2",
+    "sentencepiece": "0.2.1",
+    "tokenizers": "0.21.4",
+    "transformers": "4.48.3"
+  },
+  "source": "https://huggingface.co/intfloat/multilingual-e5-small/blob/fd1525a9fd15316a2d503bf26ab031a61d056e98/model.safetensors",
+  "training": false,
+  "trust_remote_code": false,
+  "weight_file": "model.safetensors",
+  "weight_sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+  "window_body_tokens": 384,
+  "window_stride_tokens": 256
+}

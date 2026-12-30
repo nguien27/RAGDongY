@@ -1,0 +1,8 @@
+{
+  "bootstrap_actual_input_hash_verified": true,
+  "modular_backend_Service_and_Bridge_AST_unchanged": true,
+  "ui_fixture_tests_passed": 3,
+  "git_ignored_private_and_var": true,
+  "real_local_gemma_inference_tested": false,
+  "evaluation_50_not_yet_built": true
+}

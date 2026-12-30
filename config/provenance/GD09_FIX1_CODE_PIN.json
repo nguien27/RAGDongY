@@ -1,0 +1,11 @@
+{
+  "version": "GD09_FIX1",
+  "code_sha256": {
+    "frozen_backend.py": "01d759d62586616ee15421a7e86d8ac1b5fc0b954a367e47b5a7b50e5b5c2166",
+    "improved_backend.py": "4b492381876ee7bd2549641e0b89937ff5c8630ac13f7f87b14f2addaf85efac",
+    "retrieval.py": "5bff290d25a1aca17fef94508455a41f885d49a1facca8fdfc54cc966cb9dc2c"
+  },
+  "evidence_file": "RAGDONGY_GD09_FIX1_RESULT(2).zip/EVAL_STATE.json",
+  "same_unchanged_code_as_evaluation": true,
+  "tool_manifest_sha256": "78d78077f7729a0239e7349dff5d43cac7f525001ae1351e8d73bced87086c3d"
+}

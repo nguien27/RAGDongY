@@ -1,0 +1,11 @@
+{
+  "input_file": "RAGDONGY_LG06_TEXT_INPUT.zip",
+  "input_sha256": "083aa95adb17580949d58dcf92c3586bdfe23a3efb37cd6d603291945c4d3a9d",
+  "tool_name": "RAGDONGY_LG06_TEXT_TOOL",
+  "payload_name": "RAGDONGY_LG06_TEXT_PAYLOAD.b64",
+  "backend_release": "LG06_TEXT",
+  "engine_commit": "aaebfe1bb8d55deb6a4304d357a3bf4c92fcd40a",
+  "data": "4 curated Vietnamese TCM textbooks; 599 extraction pages; 1153 E5 windows",
+  "model": "gemma3:12b-it-q4_K_M",
+  "gradio": "6.15.0"
+}
